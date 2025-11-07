@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>転職アンケート - Instagram Story風</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <!-- プログレスバー -->
+        <div class="progress-container">
+            <div class="progress-bar" data-index="0"></div>
+            <div class="progress-bar" data-index="1"></div>
+            <div class="progress-bar" data-index="2"></div>
+            <div class="progress-bar" data-index="3"></div>
+            <div class="progress-bar" data-index="4"></div>
+        </div>
+
+        <!-- 左右タップエリア -->
+        <div class="tap-zone tap-zone-left" id="tapLeft"></div>
+        <div class="tap-zone tap-zone-right" id="tapRight"></div>
+
+        <!-- 動画背景コンテナ -->
+        <div class="video-container">
+            <!-- 質問1の背景 -->
+            <video class="video-bg active" data-index="0" muted playsinline loop>
+                <source src="https://assets.mixkit.co/videos/preview/mixkit-modern-office-with-people-working-4613-large.mp4" type="video/mp4">
+            </video>
+            <!-- 質問2の背景 -->
+            <video class="video-bg" data-index="1" muted playsinline loop>
+                <source src="https://assets.mixkit.co/videos/preview/mixkit-person-typing-on-a-laptop-4907-large.mp4" type="video/mp4">
+            </video>
+            <!-- 質問3の背景 -->
+            <video class="video-bg" data-index="2" muted playsinline loop>
+                <source src="https://assets.mixkit.co/videos/preview/mixkit-business-people-talking-in-an-office-4896-large.mp4" type="video/mp4">
+            </video>
+            <!-- 質問4の背景 -->
+            <video class="video-bg" data-index="3" muted playsinline loop>
+                <source src="https://assets.mixkit.co/videos/preview/mixkit-woman-working-on-laptop-at-home-4245-large.mp4" type="video/mp4">
+            </video>
+            <!-- 完了画面の背景 -->
+            <video class="video-bg" data-index="4" muted playsinline loop>
+                <source src="https://assets.mixkit.co/videos/preview/mixkit-happy-business-team-celebrating-4895-large.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <!-- オーバーレイ（暗くする） -->
+        <div class="overlay"></div>
+
+        <!-- コンテンツコンテナ -->
+        <div class="content-container">
+            <!-- 質問1 -->
+            <div class="screen active" data-screen="0">
+                <div class="question-content fade-in">
+                    <h2 class="question-title">転職の目的は？</h2>
+                    <div class="options">
+                        <button class="option-btn" data-value="年収アップ">年収アップ</button>
+                        <button class="option-btn" data-value="リモートワーク">リモートワーク</button>
+                        <button class="option-btn" data-value="休暇">休暇</button>
+                        <button class="option-btn" data-value="労働環境改善">労働環境改善</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 質問2 -->
+            <div class="screen" data-screen="1">
+                <div class="question-content fade-in">
+                    <h2 class="question-title">理想の年収は？</h2>
+                    <div class="options">
+                        <button class="option-btn" data-value="500万">500万</button>
+                        <button class="option-btn" data-value="600万">600万</button>
+                        <button class="option-btn" data-value="700万以上">700万以上</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 質問3 -->
+            <div class="screen" data-screen="2">
+                <div class="question-content fade-in">
+                    <h2 class="question-title">転職希望時期は？</h2>
+                    <div class="options">
+                        <button class="option-btn" data-value="3ヶ月以内">3ヶ月以内</button>
+                        <button class="option-btn" data-value="1ヶ月以内">1ヶ月以内</button>
+                        <button class="option-btn" data-value="決まっていない">決まっていない</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 質問4 -->
+            <div class="screen" data-screen="3">
+                <div class="question-content fade-in">
+                    <h2 class="question-title">ライフシフトラボを<br>知っていますか？</h2>
+                    <div class="options">
+                        <button class="option-btn" data-value="はい">はい</button>
+                        <button class="option-btn" data-value="いいえ">いいえ</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 完了画面 -->
+            <div class="screen" data-screen="4">
+                <div class="completion-content fade-in">
+                    <div class="completion-icon">✓</div>
+                    <h2 class="completion-title">アンケート完了</h2>
+                    <p class="completion-message">ご協力ありがとうございました</p>
+                    <a href="https://lifeshiftlab.jp" class="completion-btn" target="_blank">詳細を見る</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
